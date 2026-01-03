@@ -1,0 +1,3445 @@
+<!DOCTYPE html>
+<html class="no-js" lang="">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="x-ua-compatible" content="ie=edge" />
+		<title>Site title</title>
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="shortcut icon" type="image/x-icon" href="#" />
+		<!-- Place favicon.ico in the root directory -->
+
+		<style>
+			/**
+* @license
+*
+* Font Family: Clash Display
+* Designed by: Indian Type Foundry
+* URL: https://www.fontshare.com/fonts/clash-display
+* © 2025 Indian Type Foundry
+*
+* Clash Display Extralight 
+* Clash Display Light 
+* Clash Display Regular 
+* Clash Display Medium 
+* Clash Display Semibold 
+* Clash Display Bold 
+* Clash Display Variable (Variable font)
+
+*
+*/
+
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/luoekj.woff2") format("woff2"), url("https://files.catbox.moe/2qlw63.woff") format("woff"), url("https://files.catbox.moe/h3tm1t.ttf") format("truetype");
+				font-weight: 200;
+				font-display: swap;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/oy43xl.woff2") format("woff2"), url("https://files.catbox.moe/cx893v.woff") format("woff"), url("https://files.catbox.moe/emajt1.ttf") format("truetype");
+				font-weight: 300;
+				font-display: swap;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/i4koyl.woff2") format("woff2"), url("https://files.catbox.moe/s9yj86.woff") format("woff"), url("https://files.catbox.moe/dvj6iu.ttf") format("truetype");
+				font-weight: 400;
+				font-display: swap;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/lqkgix.woff2") format("woff2"), url("https://files.catbox.moe/6gwaj5.woff") format("woff"), url("https://files.catbox.moe/ezrzr5.ttf") format("truetype");
+				font-weight: 500;
+				font-display: swap;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/wkmdbm.woff2") format("woff2"), url("https://files.catbox.moe/r59cim.woff") format("woff"), url("https://files.catbox.moe/sxaomp.ttf") format("truetype");
+				font-weight: 600;
+				font-display: swap;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: "ClashDisplay";
+				src: url("https://files.catbox.moe/g3a5t6.woff2") format("woff2"), url("https://files.catbox.moe/ytmex0.woff") format("woff"), url("https://files.catbox.moe/kfc9uc.ttf") format("truetype");
+				font-weight: 700;
+				font-display: swap;
+				font-style: normal;
+			}
+			/**
+* This is a variable font
+* You can control variable axes as shown below:
+* font-variation-settings: wght 700.0;
+*
+* available axes:
+'wght' (range from 200.0 to 700.0
+*/
+			@font-face {
+				font-family: "ClashDisplay-Variable";
+				src: url("https://files.catbox.moe/p97o5c.woff2") format("woff2"), url("https://files.catbox.moe/rboiru.woff") format("woff"), url("https://files.catbox.moe/pb3hxk.ttf") format("truetype");
+				font-weight: 200 700;
+				font-display: swap;
+				font-style: normal;
+			}
+
+			/*   Theme default css */
+			@font-face {
+				font-family: "Pixeloid Sans";
+				src: url("https://files.catbox.moe/ljm3iq.ttf") format("truetype");
+				font-weight: 400;
+			}
+			@font-face {
+				font-family: "Pixeloid Sans";
+				src: url("https://files.catbox.moe/uwm1ga.ttf") format("truetype");
+				font-weight: 700;
+			}
+
+			@import url("https://fonts.googleapis.com/css2?family=Readex+Pro:wght@160..700&display=swap");
+			/* ======font family=========
+font-family: "Pixeloid Sans";
+font-family: 'ClashDisplay';
+font-family: "Readex Pro", sans-serif;
+*/
+			/*------------ font end ---------------- */
+
+			/*------------ grid layout start  ---------------- */
+
+			:root {
+				--pix: "Pixeloid Sans";
+				--clash: "ClashDisplay";
+				--Readex: "Readex Pro", sans-serif;
+
+				--f18: 18px;
+				--f20: 20px;
+				--f22: 22px;
+				--f24: 24px;
+				--f28: 28px;
+				--f30: 30px;
+				--f32: 32px;
+				--f36: 36px;
+				--f40: 40px;
+				--f48: 48px;
+			}
+
+			body {
+				font-weight: 400;
+				font-size: 16px;
+				margin: 0;
+				padding: 0;
+				background: #0e0c0c;
+				color: #fff;
+				font-family: "ClashDisplay";
+			}
+
+			::after,
+			::before,
+			* {
+				box-sizing: border-box;
+			}
+
+			img {
+				max-width: 100%;
+			}
+			b {
+				font-weight: 700;
+			}
+			p {
+				margin: 0;
+			}
+			button {
+				cursor: pointer;
+				border: none;
+				padding: 0;
+				background: none;
+			}
+
+			a:focus,
+			button:focus {
+				text-decoration: none;
+				outline: none;
+			}
+
+			a:focus,
+			a:hover {
+				text-decoration: none;
+			}
+
+			a,
+			button {
+				color: inherit;
+				outline: medium none;
+				text-decoration: none;
+			}
+
+			button:focus,
+			input:focus,
+			input:focus,
+			textarea,
+			textarea:focus {
+				outline: 0;
+			}
+
+			h1,
+			h2,
+			h3,
+			h4,
+			h5,
+			h6 {
+				margin-top: 0px;
+				font-weight: 700;
+				margin-bottom: 0;
+			}
+
+			h1 a,
+			h2 a,
+			h3 a,
+			h4 a,
+			h5 a,
+			h6 a {
+				color: inherit;
+			}
+
+			h1 {
+				font-size: var(--f40);
+			}
+
+			h2 {
+				font-size: 35px;
+			}
+
+			h3 {
+				font-size: var(--f28);
+			}
+
+			h4 {
+				font-size: var(--f24);
+			}
+
+			h5 {
+				font-size: var(--f20);
+			}
+
+			h6 {
+				font-size: 16px;
+			}
+
+			ul {
+				margin: 0px;
+				padding: 0px;
+			}
+
+			li {
+				list-style: none;
+			}
+
+			.thm_btn {
+				background: #f89a2e;
+				font-family: var(--pix);
+				font-size: var(--f18);
+				font-weight: 700;
+				padding: 10px 27px;
+				border-radius: 3px;
+				display: inline-block;
+			}
+
+			.thm_btn:hover {
+				background: #fff !important;
+				color: #000;
+			}
+
+			.container {
+				width: 100%;
+				padding-right: var(--bs-gutter-x, 0.75rem);
+				padding-left: var(--bs-gutter-x, 0.75rem);
+				margin-right: auto;
+				margin-left: auto;
+			}
+			@media (min-width: 768px) {
+				.container {
+					max-width: 720px;
+				}
+			}
+			@media (min-width: 992px) {
+				.container {
+					max-width: 960px;
+				}
+			}
+			.row {
+				display: flex;
+				flex-wrap: wrap;
+				margin-top: calc(-1 * var(--bs-gutter-y, 0));
+				margin-right: calc(-0.5 * var(--bs-gutter-x, 0.75rem));
+				margin-left: calc(-0.5 * var(--bs-gutter-x, 0.75rem));
+			}
+			.row > * {
+				flex-shrink: 0;
+				width: 100%;
+				max-width: 100%; /* padding-right:calc(var(--bs-gutter-x,0.75rem)); */ /* padding-left:calc(var(--bs-gutter-x,0.75rem)); */
+				margin-top: var(--bs-gutter-y, 0);
+			}
+			.col {
+				flex: 1 0 0%;
+			}
+			.col-auto {
+				flex: 0 0 auto;
+				width: auto;
+			}
+			.col-1 {
+				width: 8.333333%;
+			}
+			.col-2 {
+				width: 16.666667%;
+			}
+			.col-3 {
+				width: 25%;
+			}
+			.col-4 {
+				width: 33.333333%;
+			}
+			.col-5 {
+				width: 41.666667%;
+			}
+			.col-6 {
+				width: 50%;
+			}
+			.col-7 {
+				width: 58.333333%;
+			}
+			.col-8 {
+				width: 66.666667%;
+			}
+			.col-9 {
+				width: 75%;
+			}
+			.col-10 {
+				width: 83.333333%;
+			}
+			.col-11 {
+				width: 91.666667%;
+			}
+			.col-12 {
+				width: 100%;
+			}
+			@media (min-width: 768px) {
+				.col-md-1 {
+					width: 8.333333%;
+				}
+				.col-md-2 {
+					width: 16.666667%;
+				}
+				.col-md-3 {
+					width: 25%;
+				}
+				.col-md-4 {
+					width: 33.333333%;
+				}
+				.col-md-5 {
+					width: 41.666667%;
+				}
+				.col-md-6 {
+					width: 50%;
+				}
+				.col-md-7 {
+					width: 58.333333%;
+				}
+				.col-md-8 {
+					width: 66.666667%;
+				}
+				.col-md-9 {
+					width: 75%;
+				}
+				.col-md-10 {
+					width: 83.333333%;
+				}
+				.col-md-11 {
+					width: 91.666667%;
+				}
+				.col-md-12 {
+					width: 100%;
+				}
+			}
+			@media (min-width: 992px) {
+				.col-lg-1 {
+					width: 8.333333%;
+				}
+				.col-lg-2 {
+					width: 16.666667%;
+				}
+				.col-lg-3 {
+					width: 25%;
+				}
+				.col-lg-4 {
+					width: 33.333333%;
+				}
+				.col-lg-5 {
+					width: 41.666667%;
+				}
+				.col-lg-6 {
+					width: 50%;
+				}
+				.col-lg-7 {
+					width: 58.333333%;
+				}
+				.col-lg-8 {
+					width: 66.666667%;
+				}
+				.col-lg-9 {
+					width: 75%;
+				}
+				.col-lg-10 {
+					width: 83.333333%;
+				}
+				.col-lg-11 {
+					width: 91.666667%;
+				}
+				.col-lg-12 {
+					width: 100%;
+				}
+			}
+
+			/*------------ grid layout End  ---------------- */
+
+			/*------------ style start  ---------------- */
+
+			/* default-css END 
+================================== */
+
+			.header-area {
+				padding: 30px 0 0;
+				width: 100%;
+				z-index: 99;
+			}
+
+			.mobile-header {
+				display: none;
+			}
+			.menu-area nav ul li {
+				list-style: none;
+				display: inline-block;
+			}
+
+			.menu-area nav ul li a {
+				font-size: 14px;
+				display: inline-block;
+				position: relative;
+				font-family: var(--Readex);
+				font-weight: 300;
+				text-transform: capitalize;
+				width: max-content;
+			}
+
+			.menu-area nav ul li a img {
+				width: 10px;
+				margin-right: 3px;
+			}
+
+			.menu-area nav ul li a:after {
+				content: "";
+				position: absolute;
+				width: 0%;
+				height: 1px;
+				background: #fff;
+				left: 0;
+				bottom: 0;
+				transition: all 0.3s;
+			}
+
+			.menu-area nav ul li a:hover:after {
+				width: 100%;
+			}
+
+			.menu-area nav ul li a.active {
+				font-weight: 700;
+			}
+
+			.menu-area ul {
+				display: flex;
+				align-items: center;
+				gap: 40px;
+			}
+
+			.header__right {
+				display: flex;
+				align-items: center;
+				gap: 24px;
+				justify-content: end;
+			}
+			.player-num {
+				background: #1c1918;
+				border-radius: 50px;
+				display: flex;
+				align-items: center;
+				gap: 8px;
+				height: 50px;
+				padding: 0 18px;
+				flex-shrink: 0;
+				font-size: 12px;
+			}
+
+			.player-num i {
+				width: 20px;
+				height: 20px;
+			}
+			.user__blk {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+			}
+
+			.user__blk small {
+				font-size: 12px;
+				font-weight: 300;
+			}
+
+			.user__blk i {
+				width: 50px;
+				height: 50px;
+			}
+
+			.user__blk b {
+				display: block;
+				line-height: 1;
+				font-family: var(--pix);
+			}
+
+			/* Header section END */
+
+			/*============ component Start =============*/
+			.align-items-center {
+				align-items: center;
+			}
+			.d-none {
+				display: none;
+			}
+			.container {
+				max-width: 1200px;
+				padding: 0 15px;
+				margin: auto;
+			}
+			.text-center {
+				text-align: center;
+			}
+			/* ---------tab component ---------------*/
+
+			.tab-buttons {
+				display: flex;
+				justify-content: center;
+				gap: 30px;
+				margin-bottom: 40px;
+			}
+
+			.tab-buttons button {
+				width: max-content;
+				display: block;
+				font-size: var(--f32);
+				font-weight: 500;
+				border: 1px solid #ffffff;
+				border-radius: 40px;
+				padding: 10px 23px;
+				font-family: var(--clash);
+				position: relative;
+				line-height: 1;
+			}
+
+			.tab-btn {
+				cursor: pointer;
+				border: none;
+				background: none;
+				font-weight: bold;
+				transition: background 0.3s;
+			}
+
+			.tab-btn:hover {
+				background-color: #2b2b2b;
+			}
+
+			.tab-btn.active {
+				color: #007bff;
+				border: transparent;
+				border-width: 2px;
+			}
+
+			.tab-btn.active:after {
+				content: "";
+				position: absolute;
+				width: 100%;
+				height: 100%;
+				border-radius: 50px;
+				border: 2px solid transparent;
+				background: linear-gradient(45deg, #f86800, #f9d423) border-box;
+				-webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+				-webkit-mask-composite: destination-out;
+				mask-composite: exclude;
+				left: 0;
+				top: 0;
+			}
+
+			.tab-content {
+				position: relative;
+				padding: 15px;
+			}
+
+			.tab-pane {
+				opacity: 0;
+				visibility: hidden;
+				transition: opacity 0.3s ease-in-out;
+				position: absolute;
+				inset: 0;
+			}
+
+			.tab-pane.active {
+				opacity: 1;
+				visibility: visible;
+				position: relative;
+			}
+
+			/* ---------tab component end---------------*/
+
+			/* ---------select component ---------------*/
+			.custom-select-wrapper {
+				position: relative;
+			}
+
+			.custom-select {
+				position: relative;
+				user-select: none;
+			}
+
+			.custom-select.open .custom-select-trigger:after {
+				rotate: -180deg;
+			}
+
+			.custom-select-trigger {
+				font-weight: 700;
+				cursor: pointer;
+				font-size: var(--f36);
+				height: 70px;
+				display: flex;
+				align-items: center;
+				padding: 10px 30px;
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				display: flex;
+				justify-content: space-between;
+			}
+
+			.custom-select-trigger:after {
+				content: "";
+				position: absolute;
+				width: 20px;
+				height: 12px;
+				background: url(https://iili.io/FBvupaV.png);
+				right: 20px;
+				background-size: 18px;
+				background-repeat: no-repeat;
+			}
+
+			.custom-select-trigger img {
+				max-width: 18px;
+			}
+
+			.custom-options {
+				position: absolute;
+				top: 110%;
+				left: 0;
+				right: 0;
+				background: #fff;
+				z-index: 999;
+				box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+				opacity: 0;
+				visibility: hidden;
+				transition: all 0.3s ease;
+				max-height: 200px;
+				overflow-y: auto;
+			}
+
+			.custom-select.open .custom-options {
+				opacity: 1;
+				visibility: visible;
+			}
+
+			.custom-option {
+				padding: 14px 24px;
+				cursor: pointer;
+				display: block;
+				font-size: var(--f24);
+				font-weight: 600;
+				background: #000;
+			}
+
+			.custom-option:hover {
+				background: #2a2320;
+			}
+
+			.custom-option.selected {
+				background: #2a2320;
+			}
+			/* ---------select component End---------------*/
+
+			/* ---------accordion component start---------------*/
+			.accordion {
+				width: 100%;
+				border-radius: 10px;
+				overflow: hidden;
+			}
+
+			.accordion-header {
+				width: 100%;
+				padding: 16px 20px;
+				background: #2a2320;
+				border: none;
+				outline: none;
+				cursor: pointer;
+				text-align: left;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				font-weight: bold;
+				transition: background 0.3s;
+				font-size: var(--f32);
+			}
+
+			.accordion-body {
+				max-height: 0;
+				overflow: hidden;
+				padding: 0 20px;
+				background: #1d1816;
+				transition: max-height 0.3s ease, padding 0.3s ease;
+			}
+
+			.accordion-body.open {
+				padding: 15px 20px;
+				max-height: 500px;
+			}
+
+			.accordion-arrow {
+				transition: transform 0.3s ease;
+				max-width: 18px;
+				height: 36px;
+				display: flex;
+				align-items: center;
+			}
+
+			.accordion-arrow.rotate {
+				transform: rotate(180deg); /* upside down */
+			}
+			/* ---------accordion component End---------------*/
+
+			/*============ component End =============*/
+
+			/*============hero Area Start =============*/
+			.hero-area {
+				padding: 100px 0;
+			}
+
+			img.ob-1 {
+				position: absolute;
+				top: 0;
+				left: 0;
+				pointer-events: none;
+			}
+
+			.hero-area .row {
+				gap: 28px;
+			}
+
+			.hero__top {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				margin-bottom: 20px;
+			}
+
+			.hero__top a {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				font-size: var(--f20);
+			}
+
+			.hero__top a span {
+				display: block;
+				border-bottom: 1px solid;
+				line-height: 1;
+			}
+
+			.hero__top a img {
+				width: 18px;
+				display: block;
+			}
+			.d-server {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+			}
+
+			.d-server p {
+				text-shadow: 0 0 5px #7289da;
+				color: #7289da;
+			}
+
+			.d-server h5 {
+				font-weight: 600;
+			}
+
+			.d-server i img {
+				width: 46px;
+				flex-shrink: 0;
+			}
+			.hero-area .col-lg-3 {
+				width: 31%;
+			}
+			.box-style {
+				background: #171414;
+				border: 5px solid #2a2320;
+				border-radius: 20px;
+				position: relative;
+				overflow: hidden;
+			}
+			.Browse-blk {
+				height: 500px;
+				padding: 47px 34px 0px;
+			}
+
+			.Browse-blk p {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				font-weight: 500;
+				margin-bottom: 20px;
+			}
+
+			.Browse-blk p img {
+				width: 16px;
+			}
+
+			.Browse-blk h4 {
+				width: max-content;
+				padding-bottom: 10px;
+				margin-bottom: 15px;
+				font-family: var(--pix);
+				position: relative;
+			}
+
+			.Browse-blk h4:after {
+				content: "";
+				position: absolute;
+				width: 120px;
+				height: 2px;
+				background: linear-gradient(90deg, #171414 -25.2%, rgba(23, 20, 20, 0) -25.19%, #3e3636 55.49%, rgba(23, 20, 20, 0) 133.33%);
+				left: 0;
+				bottom: 0;
+			}
+			.gd-color,
+			.tab-btn.active {
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+			.Browse-list {
+				margin-top: 30px;
+				margin-bottom: 70px;
+			}
+
+			.Browse-list ul li {
+				padding: 12px 30px;
+				display: block;
+				background: #352b28;
+				border-radius: 5px;
+				position: relative;
+				margin-bottom: 12px;
+				font-weight: 500;
+			}
+
+			.Browse-list ul li a {
+				font-weight: 500;
+			}
+
+			.Browse-list ul li:after {
+				content: "";
+				position: absolute;
+				left: -1px;
+				top: 0;
+				width: 3px;
+				height: 100%;
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				border-radius: 10px;
+			}
+
+			.user-list ul {
+				display: flex;
+				gap: 17px;
+			}
+
+			.user-list ul a {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				border-radius: 50%;
+				overflow: hidden;
+				width: 55px;
+				height: 55px;
+			}
+			.hero-area .col-lg-9 {
+				width: 66%;
+			}
+			.Welcome-blk {
+				height: 500px;
+				padding: 45px 40px 30px;
+				box-sizing: border-box;
+				padding-right: 300px;
+			}
+
+			.Welcome-blk p {
+				color: #fff5;
+				margin-bottom: 24px;
+			}
+
+			.Welcome-blk h1 {
+				width: max-content;
+				text-shadow: 0 0 20px #f89a10;
+				font-family: var(--pix);
+				margin-bottom: 30px;
+			}
+
+			.Welcome-blk span {
+				font-size: var(--f20);
+			}
+			.MrXcoin {
+				max-width: 270px;
+				position: absolute;
+				right: 0;
+				text-align: center;
+				gap: 20px;
+				display: flex;
+				flex-direction: column;
+			}
+
+			.MrXcoin h4 {
+				background: #ffffff24;
+				width: max-content;
+				margin: auto;
+				font-family: var(--pix);
+				padding: 4px 14px;
+			}
+			.paypal-logo {
+				max-width: 170px;
+			}
+			.Refund-blk {
+				height: 300px;
+				padding: 30px;
+			}
+
+			.Refund-blk a {
+				padding: 9px 30px;
+				display: block;
+				width: max-content;
+				background: linear-gradient(116.57deg, #ff00c7 29.55%, #ff008a 68.94%);
+				border-radius: 10px;
+				transition: all 0.3s;
+			}
+
+			.Refund-blk a:hover {
+				background: #000;
+			}
+
+			.Refund-blk p {
+				color: #fff5;
+				font-size: 15px;
+				max-width: 650px;
+				margin-bottom: 30px;
+				line-height: 1.3;
+			}
+
+			.Refund-blk h4 i {
+				width: 23px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+			}
+
+			.Refund-blk h4 {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+				background: linear-gradient(116.57deg, #ff00c7 29.55%, #ff008a 68.94%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				width: max-content;
+				margin-bottom: 24px;
+				font-family: var(--pix);
+			}
+			/*============hero Area End =============*/
+
+			/*============ranks Area Start =============*/
+			.ranks-area {
+				position: relative;
+				padding-bottom: 130px;
+			}
+
+			.position-img img {
+				position: absolute;
+				pointer-events: none;
+				z-index: -1;
+			}
+
+			img.ob-10 {
+				width: 25%;
+				top: 0;
+				right: 0;
+				opacity: 0.3;
+			}
+
+			img.ob-9 {
+				right: 0;
+				top: -145px;
+			}
+
+			img.ob-8 {
+				top: 0;
+				left: 0;
+				width: 44%;
+			}
+
+			img.ob-7 {
+				max-width: 40%;
+				right: 0;
+				top: -32%;
+				opacity: 0.5;
+			}
+
+			img.ob-6 {
+				position: absolute;
+				right: 0;
+				width: 80%;
+				top: -131px;
+			}
+
+			img.ob-5 {
+				top: -130%;
+				width: 58%;
+			}
+
+			img.ob-4 {
+				right: 0;
+				max-width: 50%;
+				top: 8%;
+			}
+
+			img.ob-3 {
+				left: 50%;
+				transform: translateX(-50%);
+			}
+
+			img.ob-2 {
+				position: absolute;
+				top: -600px;
+				max-width: 50%;
+			}
+			.ranks__title {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				gap: 40px;
+			}
+
+			p.Mode-text {
+				padding: 14px 0 30px;
+				text-align: center;
+				font-weight: 500;
+			}
+
+			img.rank-icon-2 {
+				max-width: 90px;
+			}
+
+			img.rank-icon-1 {
+				width: 90px;
+			}
+
+			.title-blk h1 {
+				display: flex;
+				align-items: center;
+				position: relative;
+				font-family: var(--pix);
+				font-size: 76px;
+				padding: 0 10px;
+				line-height: 1.2;
+			}
+			.rn-left {
+				width: 14px;
+				position: absolute;
+				left: -6px;
+				top: 0;
+			}
+			.rn-right {
+				width: 25px;
+				position: absolute;
+				bottom: 0;
+				right: 0;
+			}
+
+			.ranks__tab-content .row {
+				gap: 28px;
+				justify-content: center;
+			}
+
+			.ranks__tab-content .row .col-lg-4 {
+				width: calc(33% - 15px);
+			}
+
+			.ranks__item {
+				position: relative;
+				border-radius: 8px;
+				overflow: hidden;
+				height: 680px;
+				padding: 25px;
+				padding-top: 40px;
+				background: rgb(14 15 18 / 20%);
+			}
+
+			.ranks__item ul {
+				margin: 40px 0;
+			}
+
+			.ranks__item ul li {
+				margin-bottom: 20px;
+			}
+
+			.ranks__item ul li i {
+				display: block;
+				width: 20px;
+				margin-bottom: 3px;
+			}
+
+			.ranks__item ul li a {
+				color: #3d3c3c;
+			}
+
+			.ranks__item h5 {
+				font-weight: 400;
+				width: max-content;
+			}
+
+			.ranks__item h5 span {
+				color: #87878780;
+			}
+
+			.ranks__item h1 {
+				width: max-content;
+				margin-top: 30px;
+				text-shadow: 0 0 50px #f79c2f;
+				font-size: var(--f48);
+			}
+			.rn-bag {
+				position: absolute;
+				right: 0;
+				max-width: 165px;
+				bottom: 40px;
+			}
+			.price-text {
+				margin-bottom: 30px;
+			}
+
+			.price-text h6 {
+				color: #3f3f3f;
+			}
+
+			.price-text h3 {
+				font-family: var(--pix);
+				margin: 5px 0;
+			}
+
+			.price-text small {
+				background: #f89a2e;
+				font-size: 12px;
+				font-weight: 500;
+				display: inline;
+				padding: 2px 10px;
+			}
+			.rn__btm {
+				display: flex;
+				align-items: center;
+				gap: 20px;
+			}
+
+			.rn-link {
+				color: #f89a2e;
+				text-decoration: underline;
+				font-weight: 500;
+			}
+			/*============ranks Area End =============*/
+
+			/*============key Area Start =============*/
+
+			.key-area {
+				position: relative;
+				padding-bottom: 130px;
+			}
+			.border-title {
+				display: flex;
+				align-items: center;
+				gap: 30px;
+			}
+
+			.border-title hr {
+				width: 100%;
+				border: none;
+				height: 3px;
+				background: red;
+			}
+
+			.key-title hr {
+				background: linear-gradient(90deg, #bbb1c7 -5.05%, #714cfe 100%);
+			}
+
+			.key-title .title-blk h1 {
+				background: linear-gradient(90deg, #bbb1c7 -5.05%, #714cfe 100%);
+				/* background: -webkit-linear-gradient(#eee, #333); */
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			.key__tab .tab-btn.active {
+				background: linear-gradient(90deg, #bbb1c7 -5.05%, #714cfe 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			.key__tab .tab-btn.active:after {
+				border-radius: 50px;
+				border: 2px solid transparent;
+				background: linear-gradient(45deg, #bbb1c7, #714cfe) border-box;
+				-webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+				-webkit-mask-composite: destination-out;
+				mask-composite: exclude;
+			}
+
+			.key__tab-content .row {
+				gap: 30px;
+			}
+
+			.key__tab-content .row > .col-md-6 {
+				width: calc(50% - 15px);
+			}
+			.key__tab-blk {
+				border-radius: 8px;
+				overflow: hidden;
+				position: relative;
+				height: 380px;
+				padding: 25px;
+				padding-top: 60px;
+				background: rgb(14 15 18 / 28%);
+			}
+
+			.key__tab-blk .price-text small {
+				background: #7957f8;
+			}
+
+			.key__tab-blk .price-text {
+				margin-top: 48px;
+			}
+
+			.key__tab-blk .thm_btn {
+				background: #7957f8;
+			}
+
+			.key__tab-blk p {
+				font-size: var(--f20);
+			}
+
+			.key__tab-blk p span {
+				color: #87878780;
+			}
+
+			.key__tab-blk h1 {
+				font-weight: 600;
+				font-size: var(--f48);
+				background: linear-gradient(90deg, #bbb1c7 -5.05%, #714cfe 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+			.border-top {
+				position: absolute;
+				top: 0;
+				left: 0;
+				height: 34px;
+				width: 100%;
+			}
+
+			.key-img img {
+				position: absolute;
+			}
+			.key-1 {
+				max-width: 270px;
+				right: 0;
+				bottom: 0;
+			}
+			.key-2 {
+				max-width: 100px;
+				right: 55px;
+				top: 11px;
+			}
+			.key-3 {
+				max-width: 100px;
+				bottom: 0;
+				right: 50px;
+			}
+			/*============key Area End =============*/
+
+			/*============coin Area Start =============*/
+
+			.coin-area {
+				position: relative;
+				padding-bottom: 130px;
+			}
+
+			.coin-title hr {
+				background: linear-gradient(90deg, #3cf3fb 0%, #028fd8 100%);
+			}
+
+			.coin-title .title-blk h1 {
+				background: linear-gradient(90deg, #3cf3fb 0%, #028fd8 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			.coin__tab .tab-btn.active {
+				background: linear-gradient(90deg, #3cf3fb 0%, #028fd8 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+			}
+
+			.coin__tab .tab-btn.active:after {
+				background: linear-gradient(45deg, #3cf3fb, #028fd8) border-box;
+				-webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+				-webkit-mask-composite: destination-out;
+				mask-composite: exclude;
+			}
+
+			.coin__tab-content .row {
+				justify-content: center;
+				gap: 28px;
+			}
+
+			.coin__tab-content .row .col-lg-4 {
+				width: calc(33% - 15px);
+			}
+			.coin__tab-blk {
+				height: 460px;
+				position: relative;
+				padding-top: 60px !important;
+				padding: 25px;
+				border-radius: 8px;
+				overflow: hidden;
+				background: rgb(18 19 25 / 29%);
+			}
+
+			.coin__tab-blk .rn-link {
+				color: #00a3ff;
+			}
+
+			.coin__tab-blk .price-text small,
+			.coin__tab-blk .thm_btn {
+				background: #00a3ff;
+			}
+
+			.coin__tab-blk ul li i {
+				width: 24px;
+				display: block;
+			}
+
+			.coin__tab-blk ul {
+				margin: 10px 0 95px;
+			}
+
+			.coin__tab-blk h1 {
+				font-weight: 600;
+				font-size: var(--f36);
+				color: #00a3ff;
+				text-shadow: 0 0 50px #00a3ff;
+			}
+
+			.coin-1 {
+				position: absolute;
+				max-width: 200px;
+				right: 0;
+				bottom: 40px;
+			}
+			/*============coin Area End =============*/
+
+			/*============updated Area Start =============*/
+
+			.updated-area {
+				background: #121010;
+				padding: 100px 0;
+				position: relative;
+			}
+
+			.updated-title .user__blk {
+				margin-bottom: 35px;
+				gap: 20px;
+			}
+
+			.updated-title p {
+				color: #ffffff80;
+				margin-bottom: 30px;
+			}
+
+			.updated-title h1 {
+				font-weight: 700;
+				font-size: var(--f32);
+				font-family: var(--pix);
+				margin-bottom: 10px;
+			}
+			.updated-title .user__blk b {
+				margin: 5px 0;
+			}
+			.up__blk {
+				margin-bottom: 25px;
+			}
+
+			.up__blk label {
+				font-size: var(--f20);
+				margin-bottom: 2px;
+				display: block;
+			}
+			.up-box {
+				background: #2a2320;
+				border-radius: 10px;
+			}
+
+			.up-box input {
+				width: 100%;
+				height: 70px;
+				background: no-repeat;
+				border: none;
+				color: #fff;
+				padding: 0 30px;
+				font-size: var(--f36);
+				font-weight: 700;
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				font-family: var(--clash);
+			}
+
+			.accordion-title {
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				font-weight: 700;
+				font-family: var(--clash);
+			}
+
+			.accordion-body ul li a {
+				font-size: var(--f20);
+				font-weight: 500;
+				padding: 10px 0;
+				display: block;
+				color: #f89500;
+			}
+
+			.accordion-body ul li a.border {
+				text-decoration: underline;
+			}
+
+			.accordion-body ul li a.inActive {
+				color: #f895008c;
+			}
+			.up-btn {
+				padding: 12px 30px;
+				display: inline-block;
+				background: linear-gradient(90deg, #f86800 0%, #f9d423 100%);
+				font-weight: 700;
+				border-radius: 8px;
+				font-weight: 600;
+				margin-top: 10px;
+				transition: all 0.3s;
+			}
+
+			.up-btn:hover {
+				background: linear-gradient(265deg, #f86800 0%, #f9d423 100%);
+			}
+
+			.updated-img i {
+				max-width: 500px;
+				display: block;
+				margin-left: auto;
+				margin-top: 50px;
+			}
+			/*============updated Area End =============*/
+
+			/*============footer Area Start =============*/
+
+			.footer-area {
+				padding: 70px 0;
+				overflow: hidden;
+			}
+			.footer__content {
+				display: flex;
+				align-items: end;
+				justify-content: center;
+				gap: 24px;
+			}
+
+			.footer__content ul {
+				width: 50%;
+			}
+
+			.footer__content a {
+				font-size: var(--f18);
+				color: #4f4f4f;
+				transition: all 0.3s;
+			}
+
+			.footer__content a:hover {
+				color: #fff;
+			}
+
+			.footer__content h4 {
+				font-weight: 600;
+				padding-bottom: 10px;
+			}
+
+			.footer__content li {
+				margin-bottom: 20px;
+			}
+
+			.footer__content ul:first-child {
+				text-align: right;
+				position: relative;
+				top: -7px;
+			}
+			.social-link {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+			}
+
+			.social-link a {
+				width: 24px;
+			}
+			/*============footer Area End =============*/
+
+			/*------------ style end  ---------------- */
+
+			/*------------ responsive start  ---------------- */
+			/* Big screen :1200px. */
+			@media (min-width: 1200px) and (max-width: 1500px) {
+			}
+
+			/* Normal screen :992px. */
+			@media (min-width: 992px) and (max-width: 1200px) {
+				.MrXcoin {
+					max-width: 234px;
+					bottom: 0;
+				}
+
+				.Welcome-blk {
+					padding-right: 200px;
+				}
+
+				.Welcome-blk h1 {
+					font-size: 30px;
+				}
+
+				.Browse-blk {
+					padding: 30px;
+					padding-top: 45px;
+				}
+
+				.user-list ul {
+					gap: 10px;
+				}
+
+				.ranks__tab-content .row .col-lg-4 {
+					width: calc(32% - 15px);
+				}
+
+				.rn-bag {
+					max-width: 130px;
+					bottom: 75px;
+				}
+
+				.ranks__item h1 {
+					font-size: 36px;
+				}
+				img.ob-5 {
+					top: 0;
+				}
+
+				img.ob-6 {
+					top: 17%;
+				}
+
+				img.ob-7 {
+					top: auto;
+					bottom: 0;
+					width: 50%;
+					max-width: max-content;
+				}
+
+				.coin__tab-content .row .col-lg-4 {
+					width: calc(32% - 15px);
+				}
+
+				.coin-1 {
+					max-width: 130px;
+				}
+
+				.updated-img i {
+					max-width: 400px;
+				}
+			}
+
+			/* Tablet screen :768px. */
+			@media (min-width: 768px) and (max-width: 991px) {
+				.MrXcoin {
+					max-width: 234px;
+					bottom: 0;
+					display: none;
+				}
+
+				.Welcome-blk {
+					padding-right: 20px;
+					padding: 26px;
+				}
+
+				.Welcome-blk h1 {
+					font-size: 30px;
+				}
+
+				.Browse-blk {
+					padding: 30px;
+					padding-top: 45px;
+				}
+
+				.user-list ul {
+					gap: 10px;
+				}
+
+				.ranks__tab-content .row .col-lg-4 {
+					width: calc(50% - 15px);
+				}
+
+				.rn-bag {
+					max-width: 130px;
+					bottom: 75px;
+				}
+
+				.ranks__item h1 {
+					font-size: 36px;
+				}
+				img.ob-5 {
+					top: 0;
+				}
+
+				img.ob-6 {
+					top: 17%;
+				}
+
+				img.ob-7 {
+					top: auto;
+					bottom: 0;
+					width: 50%;
+					max-width: max-content;
+				}
+
+				.coin__tab-content .row .col-lg-4 {
+					width: calc(50% - 15px);
+				}
+
+				.coin-1 {
+					max-width: 130px;
+				}
+
+				.updated-img i {
+					max-width: 400px;
+					margin: auto;
+				}
+				.menu-area ul {
+					gap: 32px;
+				}
+				.hero-area .col-lg-9 {
+					width: 56%;
+				}
+
+				.hero-area .col-lg-3 {
+					width: 40%;
+				}
+
+				.Refund-blk {
+					padding: 20px;
+					height: 360px;
+				}
+
+				.tab-buttons button {
+					font-size: 20px;
+				}
+
+				.key__tab-blk h1 {
+					font-size: 30px;
+				}
+
+				.key-1 {
+					max-width: 200px;
+				}
+
+				.updated-area .row {
+					flex-direction: column-reverse;
+				}
+
+				.updated-title {
+					padding: 50px;
+					padding-bottom: 0;
+				}
+			}
+
+			/* small screen :320px. */
+			@media (max-width: 767px) {
+				.MrXcoin {
+					max-width: 234px;
+					bottom: 0;
+					display: none;
+				}
+
+				.Welcome-blk {
+					padding-right: 20px;
+					padding: 26px;
+					text-align: center;
+					height: auto;
+				}
+
+				.Welcome-blk p {
+					text-align: left;
+				}
+
+				.Welcome-blk h1 {
+					font-size: 24px;
+					text-align: center;
+					margin-inline: auto;
+				}
+
+				.Browse-blk {
+					padding: 30px;
+					height: auto;
+				}
+
+				.user-list ul {
+					gap: 10px;
+				}
+
+				.ranks__tab-content .row .col-lg-4 {
+					width: 100%;
+				}
+
+				.rn-bag {
+					max-width: 130px;
+					bottom: 75px;
+				}
+
+				.ranks__item h1 {
+					font-size: 36px;
+				}
+				img.ob-5 {
+					top: 0;
+				}
+
+				img.ob-6 {
+					top: 17%;
+				}
+
+				img.ob-7 {
+					top: auto;
+					bottom: 0;
+					width: 50%;
+					max-width: max-content;
+				}
+
+				.coin__tab-content .row .col-lg-4 {
+					width: 100%;
+				}
+
+				.coin-1 {
+					max-width: 130px;
+				}
+
+				.updated-img i {
+					max-width: 400px;
+					margin: auto;
+				}
+				.menu-area ul {
+					gap: 32px;
+				}
+				.hero-area .col-lg-9 {
+					width: 100%;
+				}
+
+				.mobile-1 {
+					order: -1;
+				}
+
+				.hero-area .col-lg-3 {
+					width: 100%;
+				}
+
+				.Refund-blk {
+					padding: 20px;
+					height: auto;
+				}
+
+				.tab-buttons button {
+					font-size: 15px;
+				}
+
+				.key__tab-blk h1 {
+					font-size: 30px;
+				}
+
+				.key-1 {
+					max-width: 200px;
+				}
+
+				.updated-area .row {
+					flex-direction: column-reverse;
+				}
+
+				.updated-title {
+					padding: 20px;
+					padding-bottom: 0;
+				}
+				a.player-num {
+					display: none;
+				}
+
+				.menu-area {
+					display: none;
+				}
+				img.rank-icon-2 {
+					display: none;
+				}
+
+				img.rank-icon-1 {
+					display: none;
+				}
+
+				.rn-left {
+					display: none;
+				}
+
+				.rn-right {
+					display: none;
+				}
+
+				.title-blk h1,
+				.key-title .title-blk h1,
+				.coin-title .title-blk h1 {
+					background: linear-gradient(90deg, #ffffff 0%, #ffffff 100%);
+					-webkit-background-clip: text;
+					-webkit-text-fill-color: transparent;
+					text-transform: capitalize;
+					font-family: var(--clash);
+					font-size: 32px;
+					font-weight: 600;
+				}
+				.tab-buttons {
+					gap: 16px;
+				}
+
+				.hero__top {
+					display: none;
+				}
+
+				.hero-area {
+					padding: 50px 0;
+				}
+				.mobile-1 .box-style {
+					margin-inline: -10px;
+					background: no-repeat;
+					border-radius: 10px;
+					border-left: 0;
+					border-right: 0;
+				}
+
+				.box-style {
+					border-width: 3px;
+				}
+
+				.Browse-list {
+					margin-bottom: 34px;
+				}
+
+				.hero-area .row {
+					gap: 20px;
+				}
+
+				.ranks__item {
+					height: auto;
+				}
+
+				.key-title hr {
+					display: none;
+				}
+
+				.border-title {
+					justify-content: center;
+				}
+
+				.key__tab-blk {
+					height: auto;
+					background: rgb(14 15 18 / 43%);
+				}
+
+				.key__tab-content .row > .col-md-6 {
+					width: 100%;
+				}
+
+				.coin-title hr {
+					display: none;
+				}
+
+				.position-img {
+					display: none;
+				}
+
+				.ranks-area {
+					padding-bottom: 60px;
+				}
+
+				.key-area {
+					padding-bottom: 70px;
+				}
+
+				.coin-area {
+					padding-bottom: 70px;
+				}
+
+				.updated-img {
+					padding: 50px;
+					padding-top: 0;
+				}
+
+				.updated-title h1 {
+					text-align: center;
+					font-size: 24px;
+				}
+
+				.updated-title p {
+					text-align: center;
+					font-size: 14px;
+				}
+
+				.up__blk label {
+					font-size: 15px;
+				}
+
+				.custom-select-trigger {
+					font-size: 24px;
+					height: 50px;
+				}
+
+				.up-box input {
+					font-size: 24px;
+					height: 50px;
+				}
+
+				.accordion-title {
+					font-size: 24px;
+				}
+
+				.accordion-header {
+					padding: 7px 20px;
+				}
+
+				.accordion-body ul li a {
+					padding: 5px 0;
+					font-size: 16px;
+				}
+
+				.updated-area {
+					padding: 50px 0 50px;
+				}
+
+				.footer__content {
+					flex-direction: column;
+					gap: 0;
+				}
+
+				.footer__content ul {
+					width: 100%;
+					text-align: center;
+				}
+
+				.footer__content ul:first-child {
+					text-align: center;
+				}
+
+				.social-link {
+					justify-content: center;
+				}
+
+				.footer__content li {
+					margin-bottom: 14px;
+				}
+
+				.footer-area {
+					padding: 50px 0;
+				}
+				.header__right {
+					display: none;
+				}
+				.mobile-header {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+				}
+
+				a.logo {
+					max-width: 90px;
+				}
+
+				.header-area {
+					padding-top: 10px;
+				}
+			}
+
+			/* Large Mobile screen :480px. */
+			@media only screen and (min-width: 480px) and (max-width: 767px) {
+				.container {
+					width: 450px;
+				}
+				.mobile-1 .box-style {
+					border: 3px solid #2a2320;
+					border-radius: 20px;
+					margin-inline: 0px;
+				}
+			}
+
+			/*------------ responsive end  ---------------- */
+		</style>
+	</head>
+	<body>
+		<!-- header-area START -->
+		<div class="header-area">
+			<div class="container lg">
+				<div class="row align-items-center">
+					<div class="col-12">
+						<div class="mobile-header">
+							<a href="" class="logo"><img src="https://iili.io/FBvAIwX.png" alt="" /></a>
+							<a class="user__blk">
+								<i><img src="https://iili.io/FBv76Kb.png" alt="" /></i>
+								<div class="">
+									<b>purple_user</b>
+									<small>Back to Home</small>
+								</div>
+							</a>
+						</div>
+					</div>
+					<div class="col-lg-7 col-md-7">
+						<div class="menu-area">
+							<nav>
+								<ul id="nav">
+									<li><a href="#" class="active">Store</a></li>
+									<li><a href="#">Voting</a></li>
+									<li><a href="#">News</a></li>
+									<li><a href="#">Support</a></li>
+									<li>
+										<a href="#"><img src="https://iili.io/FBv7wlf.png" alt="" /> Forum </a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+					</div>
+					<div class="col-lg-5 col-md-5 col-6">
+						<div class="header__right">
+							<a href="" class="player-num">
+								<i><img src="https://iili.io/FBvusje.png" alt="" /></i> 1548 players
+							</a>
+							<a class="user__blk">
+								<i><img src="https://iili.io/FBv76Kb.png" alt="" /></i>
+								<div class="">
+									<b>purple_user</b>
+									<small>Back to Home</small>
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<main>
+			<!--------- Section START ---------->
+			<section class="hero-area">
+				<img src="https://iili.io/FBv5iuI.png" class="ob-1" alt="" />
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12">
+							<div class="hero__top">
+								<a href=""><img src="https://iili.io/FBvAn8N.png" alt="" /> <span>Back Home Page</span></a>
+								<div class="d-server">
+									<i><img src="https://iili.io/FBvum3Q.png" alt="" /></i>
+									<div class="">
+										<h5>Discord Server</h5>
+										<p>542 players are online</p>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-3 col-md-5">
+							<div class="box-style">
+								<div class="Browse-blk">
+									<h4 class="gd-color">Browse Now</h4>
+									<div class="Browse-list">
+										<ul>
+											<li><a href="" class="active gd-color">Survival</a></li>
+											<li><a href="">Lifesteal</a></li>
+											<li><a href="">Skyblock</a></li>
+										</ul>
+									</div>
+									<p><img src="https://iili.io/FBv7WVn.png" alt="" /> Recent Payments</p>
+									<div class="user-list">
+										<ul>
+											<li>
+												<a href=""><img src="https://iili.io/FBv7vNS.png" alt="" /></a>
+											</li>
+											<li>
+												<a href=""><img src="https://iili.io/FBv78D7.png" alt="" /></a>
+											</li>
+											<li>
+												<a href=""><img src="https://iili.io/FBv7riu.png" alt="" /></a>
+											</li>
+											<li>
+												<a href=""><img src="https://iili.io/FBv7vNS.png" alt="" /></a>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-9 col-md-7 mobile-1">
+							<div class="box-style">
+								<div class="Welcome-blk">
+									<div class="MrXcoin">
+										<h4>MrXcoin</h4>
+										<img src="https://iili.io/FBvAYF4.png" alt="" />
+									</div>
+									<span class="gd-color">Welcome to</span>
+									<h1 class="gd-color">CraftersHQ Store!</h1>
+									<p>All purchases made here go towards supporting the server's long-term success. Our server is designed to be as freely available as possible, with everything you'll find here available in-game for free.</p>
+									<p>However, purchases help us continue to develop and grow CraftersHQ and are greatly appreciated. To begin, select your desired category from the sidebar and ensure all information is correct before purchase. You must have the cardholder's permission before making any purchases.</p>
+									<img src="https://iili.io/FBv5y8l.png" class="paypal-logo" alt="" />
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-9">
+							<div class="box-style">
+								<div class="Refund-blk">
+									<h4>
+										<i><img src="https://iili.io/FBv7Fne.png" alt="" /></i> Refund Policy
+									</h4>
+									<p>
+										All purchases made here go towards supporting the server's long-term success. Our server is designed to be as freely available as possible, with everything you'll find here available in-game for free. However, purchases help us continue to develop and grow CraftersHQ and are greatly appreciated. <br />
+										To begin, select your desired category from the sidebar and ensure all information is correct before purchase. You must have the cardholder's permission before making any purchases.
+									</p>
+									<a href="">More</a>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-3">
+							<div class="box-style">
+								<div class="Refund-blk">
+									<h4>
+										<i><img src="https://iili.io/FBvuy8B.png" alt="" /></i> Contact Us
+									</h4>
+									<p>All purchases made here go towards supporting the server's long-term success. Our server is designed to be as freely available as possible, with everything you'll find here available in-game for free.</p>
+									<a href="">Discord</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!--------- Section End ---------->
+
+			<!--------- Section START ---------->
+			<section class="ranks-area">
+				<div class="position-img">
+					<img src="https://iili.io/FBvRBWu.png" class="ob-2" alt="" />
+					<img src="https://iili.io/FBv5TEG.png" class="ob-3" alt="" />
+					<img src="https://iili.io/FBvRu5B.png" class="ob-4" alt="" />
+				</div>
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12 text-center">
+							<div class="ranks__title">
+								<img src="https://iili.io/FBv7JuS.png" class="rank-icon-1" alt="" />
+								<div class="title-blk">
+									<h1 class="gd-color"><img src="https://iili.io/FBv7YKJ.png" class="rn-left" alt="" /> RANKS <img src="https://iili.io/FBv7cSR.png" alt="" class="rn-right" /></h1>
+								</div>
+								<img src="https://iili.io/FBv72t9.png" class="rank-icon-2" alt="" />
+							</div>
+							<p class="Mode-text">For the Survival Mode.</p>
+						</div>
+						<div class="col-lg-12">
+							<div class="ranks__tab">
+								<div class="tab-container">
+									<div class="tab-buttons">
+										<button class="tab-btn active" data-tab="rank1">Survival</button>
+										<button class="tab-btn" data-tab="rank2">Lifesteal</button>
+										<button class="tab-btn" data-tab="rank3">Skyblock</button>
+									</div>
+									<div class="tab-content">
+										<div class="tab-pane active" id="rank1">
+											<div class="ranks__tab-content">
+												<div class="row">
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7BFj.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">VIP</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7Ccx.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">ELITE</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7zAB.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7IwP.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER+</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="rank2">
+											<div class="ranks__tab-content">
+												<div class="row">
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7BFj.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">VIP</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7Ccx.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">ELITE</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7zAB.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7IwP.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER+</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="rank3">
+											<div class="ranks__tab-content">
+												<div class="row">
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7BFj.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">VIP</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7Ccx.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">ELITE</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7zAB.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-lg-4 col-md-6">
+														<div class="ranks__item">
+															<img src="https://iili.io/FBv7iUx.png" class="border-top" alt="" />
+															<img src="https://iili.io/FBv7IwP.png" class="rn-bag" alt="" />
+															<h1 class="gd-color">CRAFTER+</h1>
+															<h5>Forever <span>(Rank)</span></h5>
+															<ul>
+																<li>
+																	<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																	<p>+100% Gold Income</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7AoF.png" alt="" /></i>
+																	<p>New+ 80 Cosmetics</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv7RMg.png" alt="" /></i>
+																	<p>Join Server Notification</p>
+																</li>
+																<li>
+																	<i><img src="https://iili.io/FBv75Pa.png" alt="" /></i>
+																	<p>Weekly Reward</p>
+																	<a href="">and more... (4)</a>
+																</li>
+															</ul>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!--------- Section End ---------->
+
+			<!--------- Section START ---------->
+			<section class="key-area">
+				<div class="position-img">
+					<img src="https://iili.io/FBvAAns.png" class="ob-5" alt="" />
+					<img src="https://iili.io/FBv54vp.png" class="ob-6" alt="" />
+					<img src="https://iili.io/FBv5M4j.png" class="ob-7" alt="" />
+				</div>
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12">
+							<div class="border-title key-title">
+								<hr />
+								<div class="title-blk">
+									<h1><img src="https://iili.io/FBvABFR.png" class="rn-left" alt="" /> KEYS <img src="https://iili.io/FBvACap.png" alt="" class="rn-right" /></h1>
+								</div>
+								<hr />
+							</div>
+							<p class="Mode-text">For the Survival Mode.</p>
+						</div>
+						<div class="col-lg-12">
+							<div class="key__tab">
+								<div class="tab-container">
+									<div class="tab-buttons">
+										<button class="tab-btn active" data-tab="key1">Survival</button>
+										<button class="tab-btn" data-tab="key2">Lifesteal</button>
+										<button class="tab-btn" data-tab="key3">Skyblock</button>
+									</div>
+									<div class="tab-content">
+										<div class="tab-pane active" id="key1">
+											<div class="key__tab-content">
+												<div class="row">
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvA2Zg.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAdwF.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvAFna.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAKMJ.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="key2">
+											<div class="key__tab-content">
+												<div class="row">
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvA2Zg.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAdwF.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvAFna.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAKMJ.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="key3">
+											<div class="key__tab-content">
+												<div class="row">
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvA2Zg.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAdwF.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+													<div class="col-md-6">
+														<div class="key__tab-blk">
+															<img src="https://iili.io/FBv7dw7.png" class="border-top" alt="" />
+															<div class="key-img">
+																<img src="https://iili.io/FBvAFna.png" class="key-1" alt="" />
+																<img src="https://iili.io/FBvAKMJ.png" class="key-2" alt="" />
+																<img src="https://iili.io/FBvAf6v.png" class="key-3" alt="" />
+															</div>
+															<h1>COSMETIC KEY</h1>
+															<p>Gaming Asset <span>(Key)</span></p>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<a href="" class="thm_btn">Buy</a>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!--------- Section End ---------->
+
+			<!--------- Section START ---------->
+			<section class="coin-area">
+				<div class="position-img">
+					<img src="https://iili.io/FBv5D6G.png" class="ob-8" alt="" />
+					<img src="https://iili.io/FBv7pig.png" class="ob-9" alt="" />
+					<img src="https://iili.io/FBv7NS4.png" class="ob-10" alt="" />
+				</div>
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-12">
+							<div class="border-title coin-title">
+								<hr />
+								<div class="title-blk">
+									<h1><img src="https://iili.io/FBvuiu9.png" class="rn-left" alt="" /> COINS <img src="https://iili.io/FBvutGj.png" alt="" class="rn-right" /></h1>
+								</div>
+								<hr />
+							</div>
+							<p class="Mode-text">For the Survival Mode.</p>
+						</div>
+						<div class="col-lg-12">
+							<div class="coin__tab">
+								<div class="tab-container">
+									<div class="tab-buttons">
+										<button class="tab-btn active" data-tab="coin1">Survival</button>
+										<button class="tab-btn" data-tab="coin2">Lifesteal</button>
+										<button class="tab-btn" data-tab="coin3">Skyblock</button>
+									</div>
+									<div class="tab-content">
+										<div class="tab-pane active" id="coin1">
+											<div class="coin__tab-content">
+												<div class="row">
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="coin2">
+											<div class="coin__tab-content">
+												<div class="row">
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="tab-pane" id="coin3">
+											<div class="coin__tab-content">
+												<div class="row">
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+													<div class="col-md-6 col-lg-4">
+														<div class="coin__tab-blk">
+															<img src="https://iili.io/FBvuZCb.png" class="border-top" alt="" />
+															<div class="coin-img">
+																<img src="https://iili.io/FBvuD6x.png" class="coin-1" alt="" />
+															</div>
+															<h1>500 Coins</h1>
+															<p>Value</p>
+															<div class="">
+																<ul>
+																	<li>
+																		<i><img src="https://iili.io/FBv7Tt1.png" alt="" /></i>
+																		<p>+500 Coins</p>
+																	</li>
+																</ul>
+															</div>
+															<div class="price-text">
+																<small>-25%</small>
+																<h3>5.59 $</h3>
+																<h6><del>7.45 $</del></h6>
+															</div>
+															<div class="rn__btm">
+																<a href="" class="thm_btn">Buy</a>
+																<a href="" class="rn-link">More Info</a>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!--------- Section End ---------->
+
+			<!---------updated Section START ---------->
+			<section class="updated-area">
+				<div class="container">
+					<div class="row">
+						<div class="col-lg-6">
+							<div class="updated-title">
+								<h1>UPGRADE RANK</h1>
+								<p>You can easily upgrade your rank more cheaply!</p>
+								<a class="user__blk">
+									<i><img src="https://iili.io/FBv76Kb.png" alt="" /></i>
+									<div class="">
+										<b>purple_user</b>
+										<b class="gd-color">ELITE</b>
+									</div>
+								</a>
+								<div class="up__blk">
+									<label for="">Choose the game mode:</label>
+									<div class="up-box">
+										<div class="custom-select-wrapper">
+											<div class="custom-select">
+												<div class="custom-select-trigger">Survival</div>
+												<div class="custom-options">
+													<span class="custom-option selected" data-value="1">Option 1</span>
+													<span class="custom-option" data-value="2">Option 2</span>
+													<span class="custom-option" data-value="3">Option 3</span>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="up__blk">
+									<label for="">Your Current Rank:</label>
+									<div class="up-box">
+										<input type="text" placeholder="ELITE" value="ELITE" />
+									</div>
+								</div>
+								<div class="up__blk">
+									<label for="">To want rank do you want to promote?</label>
+									<div class="accordion">
+										<div class="accordion-item">
+											<button class="accordion-header">
+												<span class="accordion-title">CRAFTER</span>
+												<span class="accordion-arrow rotate"><img src="https://iili.io/FBvupaV.png" alt="" /></span>
+												<!-- ▼ -->
+											</button>
+											<div class="accordion-body open">
+												<ul>
+													<li><a href="" class="inActive">VIP</a></li>
+													<li><a href="" class="inActive">ELITE</a></li>
+													<li><a href="" class="border">CRAFTER</a></li>
+													<li><a href="">CRAFTER+</a></li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+								<a href="" class="up-btn">Promote Rank</a>
+							</div>
+						</div>
+						<div class="col-lg-6">
+							<div class="updated-img">
+								<i><img src="https://iili.io/FBv7QRV.png" alt="" /></i>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!---------updated Section End ---------->
+		</main>
+
+		<!---------footer Section START ---------->
+		<footer class="footer-area">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-12">
+						<div class="footer__content">
+							<ul>
+								<li><h4 class="gd-color">CraftersHQ.net</h4></li>
+								<li><a href="">Home</a></li>
+								<li><a href="">Privacy & Policy</a></li>
+								<li><a href="">Forum</a></li>
+							</ul>
+							<ul>
+								<li><a href="">Votes</a></li>
+								<li><a href="">News</a></li>
+								<li>
+									<div class="social-link">
+										<a href=""><img src="https://iili.io/FBv71AN.png" alt="" /></a>
+										<a href=""><img src="https://iili.io/FBv7ENI.png" alt="" /></a>
+									</div>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		<!---------footer Section End ---------->
+
+		<!-- JS here -->
+		<script>
+			document.querySelectorAll(".tab-container").forEach((container) => {
+				const buttons = container.querySelectorAll(".tab-btn");
+				const panes = container.querySelectorAll(".tab-pane");
+
+				buttons.forEach((button) => {
+					button.addEventListener("click", () => {
+						const target = button.getAttribute("data-tab");
+
+						// Remove active class
+						buttons.forEach((btn) => btn.classList.remove("active"));
+						panes.forEach((pane) => pane.classList.remove("active"));
+
+						// Add active class to clicked tab and target pane
+						button.classList.add("active");
+						container.querySelector(`#${target}`).classList.add("active");
+					});
+				});
+			});
+
+			document.querySelectorAll(".custom-select").forEach((select) => {
+				const trigger = select.querySelector(".custom-select-trigger");
+				const options = select.querySelectorAll(".custom-option");
+
+				// Toggle dropdown
+				trigger.addEventListener("click", () => {
+					closeAllCustomSelects();
+					select.classList.toggle("open");
+				});
+
+				// Select option
+				options.forEach((option) => {
+					option.addEventListener("click", () => {
+						select.querySelectorAll(".custom-option").forEach((o) => o.classList.remove("selected"));
+						option.classList.add("selected");
+						trigger.textContent = option.textContent;
+						select.classList.remove("open");
+					});
+				});
+			});
+
+			// Close when clicking outside
+			document.addEventListener("click", (e) => {
+				if (!e.target.closest(".custom-select")) {
+					closeAllCustomSelects();
+				}
+			});
+
+			function closeAllCustomSelects() {
+				document.querySelectorAll(".custom-select").forEach((select) => select.classList.remove("open"));
+			}
+
+			document.querySelectorAll(".accordion-header").forEach((header) => {
+				header.addEventListener("click", () => {
+					const body = header.nextElementSibling;
+					const arrow = header.querySelector(".accordion-arrow");
+
+					body.classList.toggle("open");
+					arrow.classList.toggle("rotate");
+				});
+			});
+		</script>
+	</body>
+</html>
